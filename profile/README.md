@@ -4,9 +4,9 @@
   <img alt="Codara Solutions" src="https://raw.githubusercontent.com/Codara-Solutions/.github/main/profile/assets/logo-navy.png" width="320" />
 </picture>
 
-### Applied AI, built for production
+### The company behind PIOS
 
-We help enterprise innovation and R&D teams find where AI is useful, build agentic systems, and equip their teams to operate them.
+PIOS is your company's decision centre, live. It follows what happens outside your organisation (press, social media, websites and official records) and inside it (your own channels, documents and figures), and alerts your team the moment something changes.
 
 [Website](https://www.codarasolutions.com) · [Contact](mailto:info@codarasolutions.com) · Madrid, Spain
 </div>
@@ -15,13 +15,14 @@ We help enterprise innovation and R&D teams find where AI is useful, build agent
 
 | Product | What it does | Explore |
 | --- | --- | --- |
-| **Codara Cloud** | Application hosting in Europe, with a console, CLI and MCP. | [codaracloud.com](https://codaracloud.com) |
-| **Codara Studio** | An open-source desktop workspace for supervising AI coding agents. | [Website](https://studio.codarasolutions.com) · [Source code](https://github.com/Codara-Solutions/codara-studio) |
+| **PIOS** | Your company's decision centre, live. Every alert comes with the document behind it and its date. | [codarasolutions.com](https://www.codarasolutions.com) |
+| **Codara Cloud** | The cloud for everything you build, with a console, CLI and MCP. | [codaracloud.com](https://codaracloud.com) |
+| **Codara Studio** | The desk for your coding agents: an open-source desktop workspace for supervising them. | [Website](https://studio.codarasolutions.com) · [Source code](https://github.com/Codara-Solutions/codara-studio) |
 
 ## Get involved
 
-For product issues and contributions, start with the relevant repository's README and contribution guide. For business enquiries, contact [info@codarasolutions.com](mailto:info@codarasolutions.com).
+For product issues and contributions, start with the relevant repository's README and contribution guide. For a PIOS demo or business enquiries, contact [info@codarasolutions.com](mailto:info@codarasolutions.com).
 
 Found a security issue? Please use our [private reporting instructions](https://github.com/Codara-Solutions/.github/blob/main/SECURITY.md).
 
-*También trabajamos en español. Investigamos, construimos y transferimos sistemas de IA aplicada a tu equipo.*
+*También trabajamos en español. Codara es la compañía detrás de PIOS, el centro de decisiones de tu empresa, en vivo.*
