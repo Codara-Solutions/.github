@@ -6,7 +6,7 @@
 
 ### The company behind PIOS
 
-PIOS is your company's decision centre, live. It follows what happens outside your organisation (press, social media, websites and official records) and inside it (your own channels, documents and figures), and alerts your team the moment something changes.
+PIOS is the live decision centre for your organisation. It follows what happens outside it (press, social media, websites and official records) and inside it (your own channels, documents and figures), and alerts your team the moment something changes.
 
 [Website](https://www.codarasolutions.com) · [Contact](mailto:info@codarasolutions.com) · Madrid, Spain
 </div>
@@ -15,7 +15,7 @@ PIOS is your company's decision centre, live. It follows what happens outside yo
 
 | Product | What it does | Explore |
 | --- | --- | --- |
-| **PIOS** | Your company's decision centre, live. Every alert comes with the document behind it and its date. | [codarasolutions.com](https://www.codarasolutions.com) |
+| **PIOS** | The live decision centre for your organisation. Every alert comes with the document behind it and its date. | [codarasolutions.com](https://www.codarasolutions.com) |
 | **Codara Cloud** | The cloud for everything you build, with a console, CLI and MCP. | [codaracloud.com](https://codaracloud.com) |
 | **Codara Studio** | The desk for your coding agents: an open-source desktop workspace for supervising them. | [Website](https://studio.codarasolutions.com) · [Source code](https://github.com/Codara-Solutions/codara-studio) |
 
@@ -25,4 +25,4 @@ For product issues and contributions, start with the relevant repository's READM
 
 Found a security issue? Please use our [private reporting instructions](https://github.com/Codara-Solutions/.github/blob/main/SECURITY.md).
 
-*También trabajamos en español. Codara es la compañía detrás de PIOS, el centro de decisiones de tu empresa, en vivo.*
+*También trabajamos en español. Codara es la compañía detrás de PIOS, el centro de decisiones en vivo de tu empresa.*
