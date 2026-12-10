@@ -25,4 +25,4 @@ For product issues and contributions, start with the relevant repository's READM
 
 Found a security issue? Please use our [private reporting instructions](https://github.com/Codara-Solutions/.github/blob/main/SECURITY.md).
 
-*También trabajamos en español. Codara es la compañía detrás de PIOS, el centro de decisiones en vivo de tu empresa.*
+*También trabajamos en español. Codara es la compañía detrás de PIOS, el centro de decisiones en directo de tu empresa.*
